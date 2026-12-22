@@ -211,3 +211,21 @@ neuroscan-ai/
 ├── app.py                          # Entry point utama Streamlit (Dashboard + Routing)
 ├── requirements.txt                # Daftar dependensi Python
 └── README.md                       # Dokumentasi utama proyek
+
+## Catatan Medis & Etika (Disclaimer)
+
+> {MEDICAL_DISCLAIMER}
+"""
+    return readme_content
+
+
+def main() -> None:
+    readme_path = PROJECT_ROOT / "README.md"
+    content = build_readme_markdown()
+    with open(readme_path, "w", encoding="utf-8") as f:
+        f.write(content)
+    print(f"BERHASIL: {readme_path} telah dibuat dengan 100% angka eksperimen aktual!")
+
+
+if __name__ == "__main__":
+    main()
