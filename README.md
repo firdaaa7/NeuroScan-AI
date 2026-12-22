@@ -2,7 +2,7 @@
 
 > **Aplikasi Web Klasifikasi Citra MRI Otak** menggunakan **Machine Learning Klasik** (**HOG + SVM** dan **HOG + Random Forest**) dengan antarmuka modern **Dark Navy Futuristic Glassmorphism** berbasis Streamlit.
 
-**Live Demo:** `[Akan diperbarui dengan tautan Streamlit Community Cloud pada Tahap 17]`
+**Live Demo:** [Buka NeuroScan AI](https://NAMA-APP-ANDA.streamlit.app)
 
 ---
 
