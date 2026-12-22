@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset mentah & hasil ekstraksi fitur berukuran besar (jangan di-push ke GitHub)
+data/raw/
+data/processed/
+*.zip
+
+# Sistem operasi & konfigurasi lokal IDE
+.DS_Store
+Thumbs.db
+.vscode/
