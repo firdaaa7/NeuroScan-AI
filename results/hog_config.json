@@ -1,0 +1,38 @@
+{
+    "image_size": [
+        128,
+        128
+    ],
+    "hog_parameters": {
+        "orientations": 9,
+        "pixels_per_cell": [
+            16,
+            16
+        ],
+        "cells_per_block": [
+            2,
+            2
+        ],
+        "block_norm": "L2-Hys",
+        "transform_sqrt": true
+    },
+    "feature_vector_length": 1764,
+    "dtype": "float32",
+    "shapes": {
+        "X_train": [
+            4906,
+            1764
+        ],
+        "X_val": [
+            1050,
+            1764
+        ],
+        "X_test": [
+            1050,
+            1764
+        ]
+    },
+    "memory_in_ram_mb": 47.14,
+    "compressed_file_mb": 37.16,
+    "extraction_time_seconds": 67.64
+}
