@@ -1,0 +1,73 @@
+{
+    "image_size": [
+        128,
+        128
+    ],
+    "color_mode": "Grayscale (1 channel)",
+    "normalization": "Min-Max [0.0, 1.0] float32",
+    "classes": [
+        "Glioma",
+        "Meningioma",
+        "No Tumor",
+        "Pituitary"
+    ],
+    "raw_total_valid_images": 7200,
+    "corrupted_images_count": 0,
+    "raw_original_splits": {
+        "Training": 5600,
+        "Testing": 1600
+    },
+    "raw_class_counts": {
+        "Glioma": 1800,
+        "Meningioma": 1800,
+        "No Tumor": 1800,
+        "Pituitary": 1800
+    },
+    "raw_kaggle_split_leakage": {
+        "exact_hash_overlap": 0,
+        "visual_dhash_overlap": 284
+    },
+    "cleaning": {
+        "exact_duplicates_removed": 187,
+        "conflicting_label_images_removed": 7,
+        "unique_visual_groups_dhash": 6160,
+        "grouped_near_duplicate_images": 846
+    },
+    "final_total_images": 7006,
+    "final_class_counts": {
+        "Glioma": 1785,
+        "Meningioma": 1778,
+        "No Tumor": 1681,
+        "Pituitary": 1762
+    },
+    "splits": {
+        "train": {
+            "total": 4906,
+            "per_class": {
+                "Glioma": 1251,
+                "Meningioma": 1245,
+                "No Tumor": 1177,
+                "Pituitary": 1233
+            }
+        },
+        "val": {
+            "total": 1050,
+            "per_class": {
+                "Glioma": 267,
+                "Meningioma": 267,
+                "No Tumor": 252,
+                "Pituitary": 264
+            }
+        },
+        "test": {
+            "total": 1050,
+            "per_class": {
+                "Glioma": 267,
+                "Meningioma": 266,
+                "No Tumor": 252,
+                "Pituitary": 265
+            }
+        }
+    },
+    "post_split_leakage_verified_zero": true
+}

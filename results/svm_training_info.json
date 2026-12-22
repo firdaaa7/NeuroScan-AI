@@ -1,0 +1,62 @@
+{
+    "model_name": "HOG + SVM",
+    "best_hyperparameters": {
+        "C": 10.0,
+        "gamma": "scale",
+        "kernel": "rbf"
+    },
+    "cv_folds": 3,
+    "cv_scoring": "f1_macro",
+    "best_cv_f1_macro": 0.9409,
+    "cv_results": [
+        {
+            "params": {
+                "C": 10.0,
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            "cv_f1_macro_mean": 0.9409,
+            "cv_f1_macro_std": 0.0026,
+            "mean_fold_fit_seconds": 10.63
+        },
+        {
+            "params": {
+                "C": 1.0,
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            "cv_f1_macro_mean": 0.9116,
+            "cv_f1_macro_std": 0.0062,
+            "mean_fold_fit_seconds": 11.5
+        },
+        {
+            "params": {
+                "C": 0.1,
+                "kernel": "linear"
+            },
+            "cv_f1_macro_mean": 0.8723,
+            "cv_f1_macro_std": 0.0122,
+            "mean_fold_fit_seconds": 6.41
+        },
+        {
+            "params": {
+                "C": 1.0,
+                "kernel": "linear"
+            },
+            "cv_f1_macro_mean": 0.8723,
+            "cv_f1_macro_std": 0.0122,
+            "mean_fold_fit_seconds": 6.86
+        }
+    ],
+    "validation_metrics": {
+        "accuracy": 0.9238,
+        "precision_macro": 0.9239,
+        "recall_macro": 0.9242,
+        "f1_macro": 0.9239
+    },
+    "tuning_time_seconds": 48.63,
+    "final_training_time_seconds": 85.58,
+    "model_file": "models/svm_model.pkl",
+    "model_size_mb": 22.85,
+    "n_support_vectors_total": 3068
+}

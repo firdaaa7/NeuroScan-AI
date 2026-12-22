@@ -1,0 +1,157 @@
+{
+    "test_set_size": 1050,
+    "classes": [
+        "Glioma",
+        "Meningioma",
+        "No Tumor",
+        "Pituitary"
+    ],
+    "best_model_key": "svm",
+    "best_model_name": "HOG + SVM",
+    "comparison_notes": {
+        "f1_macro_margin_percent": 5.92,
+        "accuracy_margin_percent": 6.0
+    },
+    "models": {
+        "svm": {
+            "model_key": "svm",
+            "model_name": "HOG + SVM",
+            "best_hyperparameters": {
+                "C": 10.0,
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            "test_accuracy": 0.9343,
+            "test_precision_macro": 0.9342,
+            "test_recall_macro": 0.9345,
+            "test_f1_macro": 0.9341,
+            "training_time_seconds": 85.58,
+            "tuning_time_seconds": 48.63,
+            "prediction_time_test_seconds": 5.6196,
+            "avg_prediction_time_ms": 5.352,
+            "model_size_mb": 22.85,
+            "per_class_metrics": {
+                "Glioma": {
+                    "precision": 0.9614,
+                    "recall": 0.9326,
+                    "f1_score": 0.9468,
+                    "support": 267
+                },
+                "Meningioma": {
+                    "precision": 0.9105,
+                    "recall": 0.8797,
+                    "f1_score": 0.8948,
+                    "support": 266
+                },
+                "No Tumor": {
+                    "precision": 0.93,
+                    "recall": 0.9484,
+                    "f1_score": 0.9391,
+                    "support": 252
+                },
+                "Pituitary": {
+                    "precision": 0.935,
+                    "recall": 0.9774,
+                    "f1_score": 0.9557,
+                    "support": 265
+                }
+            },
+            "confusion_matrix": [
+                [
+                    249,
+                    10,
+                    6,
+                    2
+                ],
+                [
+                    9,
+                    234,
+                    12,
+                    11
+                ],
+                [
+                    1,
+                    7,
+                    239,
+                    5
+                ],
+                [
+                    0,
+                    6,
+                    0,
+                    259
+                ]
+            ]
+        },
+        "random_forest": {
+            "model_key": "random_forest",
+            "model_name": "HOG + Random Forest",
+            "best_hyperparameters": {
+                "max_depth": null,
+                "min_samples_split": 2,
+                "n_estimators": 250
+            },
+            "test_accuracy": 0.8743,
+            "test_precision_macro": 0.8785,
+            "test_recall_macro": 0.8749,
+            "test_f1_macro": 0.8749,
+            "training_time_seconds": 12.82,
+            "tuning_time_seconds": 133.67,
+            "prediction_time_test_seconds": 0.0783,
+            "avg_prediction_time_ms": 0.0746,
+            "model_size_mb": 4.26,
+            "per_class_metrics": {
+                "Glioma": {
+                    "precision": 0.9528,
+                    "recall": 0.8315,
+                    "f1_score": 0.888,
+                    "support": 267
+                },
+                "Meningioma": {
+                    "precision": 0.8083,
+                    "recall": 0.8083,
+                    "f1_score": 0.8083,
+                    "support": 266
+                },
+                "No Tumor": {
+                    "precision": 0.9167,
+                    "recall": 0.9167,
+                    "f1_score": 0.9167,
+                    "support": 252
+                },
+                "Pituitary": {
+                    "precision": 0.8361,
+                    "recall": 0.9434,
+                    "f1_score": 0.8865,
+                    "support": 265
+                }
+            },
+            "confusion_matrix": [
+                [
+                    222,
+                    29,
+                    9,
+                    7
+                ],
+                [
+                    6,
+                    215,
+                    11,
+                    34
+                ],
+                [
+                    2,
+                    11,
+                    231,
+                    8
+                ],
+                [
+                    3,
+                    11,
+                    1,
+                    250
+                ]
+            ]
+        }
+    }
+}

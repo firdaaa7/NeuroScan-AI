@@ -1,0 +1,105 @@
+{
+    "model_name": "HOG + Random Forest",
+    "best_hyperparameters": {
+        "max_depth": null,
+        "min_samples_split": 2,
+        "n_estimators": 250
+    },
+    "cv_folds": 3,
+    "cv_scoring": "f1_macro",
+    "best_cv_f1_macro": 0.8931,
+    "cv_results": [
+        {
+            "params": {
+                "max_depth": null,
+                "min_samples_split": 2,
+                "n_estimators": 250
+            },
+            "cv_f1_macro_mean": 0.8931,
+            "cv_f1_macro_std": 0.0034,
+            "mean_fold_fit_seconds": 27.81
+        },
+        {
+            "params": {
+                "max_depth": null,
+                "min_samples_split": 5,
+                "n_estimators": 250
+            },
+            "cv_f1_macro_mean": 0.8928,
+            "cv_f1_macro_std": 0.0065,
+            "mean_fold_fit_seconds": 26.77
+        },
+        {
+            "params": {
+                "max_depth": 20,
+                "min_samples_split": 5,
+                "n_estimators": 250
+            },
+            "cv_f1_macro_mean": 0.8926,
+            "cv_f1_macro_std": 0.0063,
+            "mean_fold_fit_seconds": 24.97
+        },
+        {
+            "params": {
+                "max_depth": 20,
+                "min_samples_split": 2,
+                "n_estimators": 250
+            },
+            "cv_f1_macro_mean": 0.8924,
+            "cv_f1_macro_std": 0.0039,
+            "mean_fold_fit_seconds": 21.23
+        },
+        {
+            "params": {
+                "max_depth": 20,
+                "min_samples_split": 2,
+                "n_estimators": 150
+            },
+            "cv_f1_macro_mean": 0.89,
+            "cv_f1_macro_std": 0.0031,
+            "mean_fold_fit_seconds": 12.59
+        },
+        {
+            "params": {
+                "max_depth": null,
+                "min_samples_split": 2,
+                "n_estimators": 150
+            },
+            "cv_f1_macro_mean": 0.8899,
+            "cv_f1_macro_std": 0.0024,
+            "mean_fold_fit_seconds": 15.86
+        },
+        {
+            "params": {
+                "max_depth": 20,
+                "min_samples_split": 5,
+                "n_estimators": 150
+            },
+            "cv_f1_macro_mean": 0.8884,
+            "cv_f1_macro_std": 0.0061,
+            "mean_fold_fit_seconds": 13.37
+        },
+        {
+            "params": {
+                "max_depth": null,
+                "min_samples_split": 5,
+                "n_estimators": 150
+            },
+            "cv_f1_macro_mean": 0.8872,
+            "cv_f1_macro_std": 0.0075,
+            "mean_fold_fit_seconds": 16.4
+        }
+    ],
+    "validation_metrics": {
+        "accuracy": 0.8771,
+        "precision_macro": 0.8811,
+        "recall_macro": 0.8782,
+        "f1_macro": 0.8776
+    },
+    "tuning_time_seconds": 133.67,
+    "final_training_time_seconds": 12.82,
+    "model_file": "models/random_forest_model.pkl",
+    "model_size_mb": 4.26,
+    "average_tree_depth": 29.23,
+    "total_tree_nodes": 197622
+}
